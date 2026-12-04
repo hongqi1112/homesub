@@ -5,16 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: bitter-math-4364.vpnetwork3567.workers.dev
-  port: 443
+  server: sclass-b1.catcat321.com
+  port: 20066
   udp: true
   type: trojan
-  password: 963A4918-A630-29DA-A873-093CDF8AD784
-  sni: bitter-math-4364.vpnetwork3567.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: hk.catxstar.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

@@ -6,16 +6,13 @@
     {
       "type": "trojan",
       "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
-      "server": "bitter-math-4364.vpnetwork3567.workers.dev",
-      "server_port": 443,
-      "password": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "server": "sclass-b1.catcat321.com",
+      "server_port": 20066,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
       "tls": {
         "enabled": true,
-        "server_name": "bitter-math-4364.vpnetwork3567.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws"
+        "server_name": "hk.catxstar.com",
+        "insecure": true
       }
     },
     {
