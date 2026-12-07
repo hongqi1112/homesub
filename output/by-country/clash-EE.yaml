@@ -16,14 +16,6 @@ proxies:
     headers:
       Host: xn--alspeedtest.net.onlinewebsite24.ir
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  server: 31.56.187.52
-  port: 443
-  udp: true
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: ex.physics.rest
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
   server: 2.27.243.120
   port: 443
   udp: true
@@ -38,8 +30,19 @@ proxies:
     path: /
     headers:
       Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
+  server: 196.198.111.197
+  port: 8443
+  udp: true
+  type: vless
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
+  client-fingerprint: edge
 - name: 🇪🇪 爱沙尼亚 (Estonia) 04 - xiaohe
-  server: 0ae841g.ee3.hopnode.icu
+  server: 185.255.115.82
   port: 443
   udp: true
   type: vless
