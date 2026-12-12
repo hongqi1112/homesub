@@ -5,18 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.177
+  server: 222.167.237.236
   port: 443
   udp: true
   type: vless
-  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
   tls: true
-  servername: myrtle-sound.cdn.cachefleet.com
+  servername: tansy-crest.cdn.cachefleet.com
   skip-cert-verify: false
-  client-fingerprint: qq
   network: grpc
   grpc-opts:
-    grpc-service-name: 86851c9f1da3ba07
+    grpc-service-name: 3fa1cdac1830d911
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 103.88.243.142
   port: 11592
@@ -26,70 +25,44 @@ proxies:
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 9a7c6ct.msk5.hopnode.icu
+  server: 95.174.92.103
   port: 443
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  uuid: 7e38bd8f-c4b6-49c4-8b53-4efb7055dce5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: random
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  servername: user-ru24.nfnpx.online
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 130.49.189.158
-  port: 43558
+  server: 176.108.255.7
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  type: vless
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ
+    short-id: c47eebaddf019503
+  servername: kz2.nfnpx.online
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 185.178.208.167
+  server: 168.113.140.19
   port: 443
   udp: true
   type: vless
-  uuid: 32e4d838-71fa-0001-93d3-5047c0550eb0
+  uuid: c12e8e70-410d-4fb5-9409-b0068b8999f4
   tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
-  tls: true
-  servername: bioton-trade.ru
+  servername: cdn.juk.su
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  tls: true
-  servername: inetdostup.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v2/stream
-    headers:
-      Host: s677777.autokupol.ru
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -100,8 +73,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -112,7 +83,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
 rules:
 - MATCH,PROXIES

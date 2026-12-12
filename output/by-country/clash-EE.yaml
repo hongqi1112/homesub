@@ -5,18 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
-  server: ee-nts.meltun.org
-  port: 2053
+  server: 196.198.111.206
+  port: 8443
   udp: true
   type: vless
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: nLt7RwTvG21aZ04YygKD1cmE-wRTmS30EtDLmmqYvQk
-  servername: ee-nts.meltun.org
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
+  server: 185.193.30.94
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
   server: 2.27.243.120
   port: 443
   udp: true
@@ -31,19 +41,6 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: 144.31.172.152
-  port: 2083
-  udp: true
-  type: vless
-  uuid: bfcdf13a-5696-43af-be33-97c4e4e4b8e5
-  tls: true
-  servername: onecloudstream.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
 proxy-groups:
 - name: PROXIES
   type: select
